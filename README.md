@@ -28,6 +28,10 @@ Score
 _
 _
 - **Target Variable:** `Final
+
+## Data Quality Notes
+- Total Records: 10 students
+- Missing Values: None (clean CSV)
 Exam
 _
 _
